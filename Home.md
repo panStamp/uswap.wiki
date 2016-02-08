@@ -1,3 +1,10 @@
+* [Introduction](#introduction)
+* [Device class](device-class)
+* [Available device subclasses](device-subclasses)
+* [MQTT+HTTP gateway](https://github.com/panStamp/uswap/tree/master/examples/mqttgateway)
+
+# Introduction
+
 uSWAP is a tiny C++ library for Arduinos and ESP8266 implementing [SWAP](https://github.com/panStamp/panstamp/wiki/Simple%20Wireless%20Abstract%20Protocol) (Simple Wireless Abstract Protocol). uSWAP has been specifically designed for compact SWAP-IP gateways and Arduino-based SWAP coordinators.
 
 Unlike [pyswap](https://github.com/panStamp/python_tools/tree/master/pyswap) (Python) and the rest of SWAP libraries (Java, Perl), uSWAP does not use dynamic allocation of SWAP objects or self-incrementing endpoint tables. Instead, SWAP devices need to be declared in the code, which makes this library really compact and memory efficient. uSWAP does not either rely on external Device Definition Files so each supported device needs its own C++ class describing endpoints and data parsing.
