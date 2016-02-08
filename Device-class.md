@@ -3,7 +3,7 @@
   * [updateRegister](#updateregister)
   * [getValue](#getvalue)
   * [controlOutput](#controloutput)
-* [Available device subclasses](Device subclasses)
+* [Available device subclasses](Device-subclasses)
 
 # Introduction
 
