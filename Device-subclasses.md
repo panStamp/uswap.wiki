@@ -29,6 +29,7 @@ uint8_t binOutputs[8];
 
 Endpoints can be accessed from [mqttgateway](https://github.com/panStamp/uswap/tree/master/examples/mqttgateway) (via MQTT and HTTP) by means of the following names:
 
+```
 _BINOUT0_ : binary endpoint 0
 _BINOUT1_ : binary endpoint 1
 _BINOUT2_ : binary endpoint 2
@@ -42,3 +43,4 @@ _PWMOUT0_ : PWM output 0
 _PWMOUT1_ : PWM output 1
 _PWMOUT2_ : PWM output 2
 _PWMOUT3_ : PWM output 3
+```
