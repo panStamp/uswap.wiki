@@ -1,4 +1,4 @@
-* [Introduction](#introduction)
+* [Device subclasses](#device-subclasses)
   * [BINOUTS](#binouts)
   * [CO2METER](#co2meter)
   * [CURRENTMETER](#currentmeter)
